@@ -2,11 +2,11 @@
 layout: page
 abstract_page: true
 title: "Operational Research and Machine Learning applied to the long-term planning of the global upstream Supply Chain at Renault"
-permalink: /abstracts/2026/12-JJ-mathis-brichet/
+permalink: /abstracts/2026/12-11-mathis-brichet/
 ---
 
 **Speaker:** Mathis Brichet  
-**Date:** JOUR JJ December 2026
+**Date:** Friday 11 December 2026
 
 ## Abstract
 
