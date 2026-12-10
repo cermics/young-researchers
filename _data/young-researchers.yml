@@ -1,3 +1,11 @@
+- TI: "Stabilization of hyperbolic systems: F-equivalence and Lyapunov methods"
+  abstract: "/abstracts/2026/12-15-gregoire-elinck/"
+  AU: Grégoire Elinck
+  labo: CERMICS
+  date: 2026/12/15
+  hour: "15:00"
+  where: CERMICS seminar room
+  next: "yes"
 - TI: "Operational Research and Machine Learning applied to the long-term planning of the global upstream Supply Chain at Renault"
   abstract: "/abstracts/2026/12-11-mathis-brichet/"
   Ahref: "https://mathbri.github.io"
@@ -14,7 +22,6 @@
   date: 2026/12/08
   hour: "15:00"
   where: CERMICS seminar room
-  next: "yes"
 - TI: "Mathematical analysis and numerical methods in statistical physics for time-dependent or correlated systems"
   abstract: "/abstracts/2026/11-26-raphael-gastaldello/"
   Ahref: "https://rgastald.github.io"
